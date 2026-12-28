@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-28T06:34:25.527112+00:00",
+  "updated_at": "2026-12-28T07:43:09.282538+00:00",
   "asin_source": "Google Sheet CSV",
   "comparison_window": "Deals qualify when they are at least 5% below the 30-day average, at least 5% below both the 7-day and 30-day averages, or at a best price in 90+ days",
   "deal_ttl_hours": 24,
   "deal_cooldown_hours": 48,
-  "active_deal_cooldown_count": 307,
-  "cooldown_suppressed_in_scan": 7,
-  "deal_count": 78,
+  "active_deal_cooldown_count": 298,
+  "cooldown_suppressed_in_scan": 10,
+  "deal_count": 76,
   "new_scan_deal_count": 3,
   "new_deals_added": 3,
   "existing_deals_updated": 0,
-  "expired_deals_removed": 2,
+  "expired_deals_removed": 5,
   "disallowed_price_type_deals_removed": 0,
   "skipped_count": 0,
   "missing_image_count": 0,
-  "non_amazon_scan_deal_count": 3,
-  "non_amazon_active_deal_count": 55,
+  "non_amazon_scan_deal_count": 2,
+  "non_amazon_active_deal_count": 54,
   "prime_exclusive_scan_deal_count": 0,
   "prime_exclusive_active_deal_count": 0,
   "lightning_deal_scan_deal_count": 0,
@@ -40,32 +40,15 @@
   "creator_campaign_deal_count": 1,
   "creator_image_update_count": 3,
   "keepa_token_usage": {
-    "updated_at": "2026-12-28T06:34:25.527138+00:00",
+    "updated_at": "2026-12-28T07:43:09.282564+00:00",
     "tracking_started_at": "2026-09-26T15:28:48+00:00",
     "window_hours": 24,
     "coverage_hours": 24,
-    "rolling_24h_tokens": 26062,
-    "average_tokens_per_hour": 1085.92,
+    "rolling_24h_tokens": 26063,
+    "average_tokens_per_hour": 1085.96,
     "all_responses_reported": true,
     "complete": true,
     "entries": [
-      {
-        "timestamp": "2026-12-27T05:35:12.375001+00:00",
-        "tokens": 882,
-        "product_tokens": 792,
-        "lightning_deal_tokens": 38,
-        "reported_responses": 44,
-        "unreported_responses": 0,
-        "product_buybox_verification_tokens": 52
-      },
-      {
-        "timestamp": "2026-12-27T06:02:05.827768+00:00",
-        "tokens": 584,
-        "product_tokens": 584,
-        "lightning_deal_tokens": 0,
-        "reported_responses": 4,
-        "unreported_responses": 0
-      },
       {
         "timestamp": "2026-12-27T07:04:33.623816+00:00",
         "tokens": 882,
@@ -387,13 +370,30 @@
         "unreported_responses": 0
       },
       {
-        "timestamp": "2026-12-28T06:34:25.527138+00:00",
+        "timestamp": "2026-12-28T06:34:25.592379+00:00",
         "tokens": 888,
         "product_tokens": 812,
         "lightning_deal_tokens": 33,
         "reported_responses": 39,
         "unreported_responses": 0,
         "product_buybox_verification_tokens": 43
+      },
+      {
+        "timestamp": "2026-12-28T07:01:56.671317+00:00",
+        "tokens": 582,
+        "product_tokens": 582,
+        "lightning_deal_tokens": 0,
+        "reported_responses": 4,
+        "unreported_responses": 0
+      },
+      {
+        "timestamp": "2026-12-28T07:43:09.282564+00:00",
+        "tokens": 870,
+        "product_tokens": 811,
+        "lightning_deal_tokens": 0,
+        "reported_responses": 6,
+        "unreported_responses": 0,
+        "product_buybox_verification_tokens": 59
       }
     ]
   },
@@ -412,10 +412,10 @@
   },
   "scan_window": {
     "total_asins": 19650,
-    "start_index": 3292,
-    "start_sheet_row": 3294,
-    "next_start_index": 3743,
-    "next_start_sheet_row": 3745,
+    "start_index": 3743,
+    "start_sheet_row": 3745,
+    "next_start_index": 4194,
+    "next_start_sheet_row": 4196,
     "scan_count": 451
   },
   "settings": {
@@ -482,34 +482,34 @@
       "price_type": "amazon",
       "label": "Amazon price",
       "keepa_price_index": 0,
-      "products_with_current_price": 60,
-      "products_with_avg30_price": 74,
+      "products_with_current_price": 68,
+      "products_with_avg30_price": 76,
       "products_lower_than_amazon_current": 0,
       "sample_current_prices": [
         {
-          "asin": "B07LGKHW5R",
-          "current_price": 10.69,
-          "amazon_current_price": 10.69
+          "asin": "B07TGKYN2G",
+          "current_price": 134.0,
+          "amazon_current_price": 134.0
         },
         {
-          "asin": "B00TSA3R94",
-          "current_price": 11.99,
-          "amazon_current_price": 11.99
+          "asin": "B004JWGYIM",
+          "current_price": 8.99,
+          "amazon_current_price": 8.99
         },
         {
-          "asin": "B001JEOIFY",
-          "current_price": 37.79,
-          "amazon_current_price": 37.79
+          "asin": "B09T3X81H3",
+          "current_price": 314.99,
+          "amazon_current_price": 314.99
         },
         {
-          "asin": "B00FKZYTPM",
-          "current_price": 8.5,
-          "amazon_current_price": 8.5
+          "asin": "B085DTZKL5",
+          "current_price": 7.47,
+          "amazon_current_price": 7.47
         },
         {
-          "asin": "B07B3XN96B",
-          "current_price": 59.99,
-          "amazon_current_price": 59.99
+          "asin": "B0764J9N5F",
+          "current_price": 8.26,
+          "amazon_current_price": 8.26
         }
       ]
     },
@@ -517,34 +517,34 @@
       "price_type": "new",
       "label": "New price",
       "keepa_price_index": 1,
-      "products_with_current_price": 344,
-      "products_with_avg30_price": 365,
+      "products_with_current_price": 365,
+      "products_with_avg30_price": 381,
       "products_lower_than_amazon_current": 10,
       "sample_current_prices": [
         {
-          "asin": "B0DCNTPMP4",
-          "current_price": 45.99,
+          "asin": "B0DCBVWXTT",
+          "current_price": 76.99,
           "amazon_current_price": null
         },
         {
-          "asin": "B0CQCSQ5Z9",
-          "current_price": 44.0,
+          "asin": "B00K6JFEHE",
+          "current_price": 82.0,
           "amazon_current_price": null
         },
         {
-          "asin": "B018UQC63O",
-          "current_price": 42.0,
+          "asin": "B0CLZK3ZSD",
+          "current_price": 12.49,
           "amazon_current_price": null
         },
         {
-          "asin": "B0DB24DNX8",
-          "current_price": 23.99,
+          "asin": "B0DDLK8M6G",
+          "current_price": 9.99,
           "amazon_current_price": null
         },
         {
-          "asin": "B01E0HYAHC",
-          "current_price": 35.97,
-          "amazon_current_price": null
+          "asin": "B07TGKYN2G",
+          "current_price": 134.0,
+          "amazon_current_price": 134.0
         }
       ]
     },
@@ -561,33 +561,33 @@
       "price_type": "buy_box",
       "label": "Buy Box price",
       "keepa_price_index": 18,
-      "products_with_current_price": 11,
-      "products_with_avg30_price": 11,
+      "products_with_current_price": 14,
+      "products_with_avg30_price": 15,
       "products_lower_than_amazon_current": 0,
       "sample_current_prices": [
         {
-          "asin": "B0D91WBPBH",
-          "current_price": 21.19,
+          "asin": "B0GYFW5LVZ",
+          "current_price": 399.99,
           "amazon_current_price": null
         },
         {
-          "asin": "B0FGJD48SZ",
-          "current_price": 94.99,
+          "asin": "B0CDW5MNK1",
+          "current_price": 12.98,
           "amazon_current_price": null
         },
         {
-          "asin": "B0FSSG1N8X",
-          "current_price": 25.98,
+          "asin": "B08GM3K8ZK",
+          "current_price": 9.39,
           "amazon_current_price": null
         },
         {
-          "asin": "B0GGQ72GFK",
-          "current_price": 5.99,
+          "asin": "B0DB2XK5TZ",
+          "current_price": 34.99,
           "amazon_current_price": null
         },
         {
-          "asin": "B0F6T97FN9",
-          "current_price": 12.99,
+          "asin": "B09WKBV33G",
+          "current_price": 17.99,
           "amazon_current_price": null
         }
       ]
@@ -618,7 +618,7 @@
     "products_with_prime_exclusive_offer": 0,
     "sample_products": [
       {
-        "asin": "B00JBJAKHY",
+        "asin": "B0DCBVWXTT",
         "has_stats": true,
         "has_csv": true,
         "has_offers": false,
@@ -626,48 +626,48 @@
         "has_prime_exclusive_offer": false,
         "raw_current_indexes": {
           "0": -1,
-          "1": -1,
+          "1": 7699,
           "10": -1,
           "18": -1
         },
         "raw_avg_indexes": {
           "0": -1,
-          "1": -1,
+          "1": 7699,
           "10": -1,
           "18": -1
         },
         "raw_avg30_indexes": {
           "0": -1,
-          "1": -1,
+          "1": 7699,
           "10": -1,
           "18": -1
         },
         "csv_track_lengths": [
           2,
-          920,
-          2,
-          2,
-          68,
+          20,
+          26,
+          2924,
+          74,
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          48,
           0,
           0,
           0,
           2,
-          8,
-          18,
+          12,
+          0,
+          0,
+          540,
+          52,
+          152,
           0,
           0
         ],
         "offer_count": 0
       },
       {
-        "asin": "B0DCNTPMP4",
+        "asin": "B00K6JFEHE",
         "has_stats": true,
         "has_csv": true,
         "has_offers": false,
@@ -675,28 +675,175 @@
         "has_prime_exclusive_offer": false,
         "raw_current_indexes": {
           "0": -1,
-          "1": 4599,
+          "1": 8200,
           "10": -1,
           "18": -1
         },
         "raw_avg_indexes": {
           "0": -1,
-          "1": 4599,
+          "1": 8200,
           "10": -1,
           "18": -1
         },
         "raw_avg30_indexes": {
           "0": -1,
-          "1": 4599,
+          "1": 8223,
           "10": -1,
           "18": -1
         },
         "csv_track_lengths": [
           2,
-          72,
+          10,
           2,
-          4750,
-          92,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "offer_count": 0
+      },
+      {
+        "asin": "B0GTWRCNDQ",
+        "has_stats": true,
+        "has_csv": true,
+        "has_offers": false,
+        "has_images_csv": false,
+        "has_prime_exclusive_offer": false,
+        "raw_current_indexes": {
+          "0": -1,
+          "1": -1,
+          "10": -1,
+          "18": -1
+        },
+        "raw_avg_indexes": {
+          "0": -1,
+          "1": -1,
+          "10": -1,
+          "18": -1
+        },
+        "raw_avg30_indexes": {
+          "0": -1,
+          "1": -1,
+          "10": -1,
+          "18": -1
+        },
+        "csv_track_lengths": [
+          146,
+          2,
+          2,
+          420,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          78,
+          2,
+          48,
+          0,
+          0
+        ],
+        "offer_count": 0
+      },
+      {
+        "asin": "B0CLZK3ZSD",
+        "has_stats": true,
+        "has_csv": true,
+        "has_offers": false,
+        "has_images_csv": false,
+        "has_prime_exclusive_offer": false,
+        "raw_current_indexes": {
+          "0": -1,
+          "1": 1249,
+          "10": -1,
+          "18": -1
+        },
+        "raw_avg_indexes": {
+          "0": -1,
+          "1": 1249,
+          "10": -1,
+          "18": -1
+        },
+        "raw_avg30_indexes": {
+          "0": -1,
+          "1": 1249,
+          "10": -1,
+          "18": -1
+        },
+        "csv_track_lengths": [
+          2,
+          30,
+          2,
+          4270,
+          100,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          0,
+          452,
+          66,
+          542,
+          0,
+          0
+        ],
+        "offer_count": 0
+      },
+      {
+        "asin": "B0DDLK8M6G",
+        "has_stats": true,
+        "has_csv": true,
+        "has_offers": false,
+        "has_images_csv": false,
+        "has_prime_exclusive_offer": false,
+        "raw_current_indexes": {
+          "0": -1,
+          "1": 999,
+          "10": -1,
+          "18": -1
+        },
+        "raw_avg_indexes": {
+          "0": -1,
+          "1": 999,
+          "10": -1,
+          "18": -1
+        },
+        "raw_avg30_indexes": {
+          "0": -1,
+          "1": 999,
+          "10": -1,
+          "18": -1
+        },
+        "csv_track_lengths": [
+          2,
+          22,
+          2,
+          2832,
+          74,
           0,
           0,
           0,
@@ -705,18 +852,67 @@
           0,
           22,
           0,
-          2,
           0,
-          3246,
-          32,
-          166,
+          0,
+          160,
+          40,
+          216,
           0,
           0
         ],
         "offer_count": 0
       },
       {
-        "asin": "B0CQCSQ5Z9",
+        "asin": "B07TGKYN2G",
+        "has_stats": true,
+        "has_csv": true,
+        "has_offers": false,
+        "has_images_csv": false,
+        "has_prime_exclusive_offer": false,
+        "raw_current_indexes": {
+          "0": 13400,
+          "1": 13400,
+          "10": -1,
+          "18": -1
+        },
+        "raw_avg_indexes": {
+          "0": 13400,
+          "1": 13330,
+          "10": -1,
+          "18": -1
+        },
+        "raw_avg30_indexes": {
+          "0": 13400,
+          "1": 13265,
+          "10": -1,
+          "18": -1
+        },
+        "csv_track_lengths": [
+          10310,
+          15322,
+          3546,
+          27506,
+          214,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2686,
+          1436,
+          2,
+          2,
+          22614,
+          152,
+          4780,
+          0,
+          0
+        ],
+        "offer_count": 0
+      },
+      {
+        "asin": "B00JBJFJE8",
         "has_stats": true,
         "has_csv": true,
         "has_offers": false,
@@ -724,97 +920,48 @@
         "has_prime_exclusive_offer": false,
         "raw_current_indexes": {
           "0": -1,
-          "1": 4400,
+          "1": 3548,
           "10": -1,
           "18": -1
         },
         "raw_avg_indexes": {
           "0": -1,
-          "1": 4395,
+          "1": 3551,
           "10": -1,
           "18": -1
         },
         "raw_avg30_indexes": {
           "0": -1,
-          "1": 4478,
+          "1": 3594,
           "10": -1,
           "18": -1
         },
         "csv_track_lengths": [
           2,
-          386,
-          12,
-          5922,
-          106,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          126,
-          8,
-          0,
-          0,
-          396,
-          50,
-          268,
-          0,
-          0
-        ],
-        "offer_count": 0
-      },
-      {
-        "asin": "B018UQC63O",
-        "has_stats": true,
-        "has_csv": true,
-        "has_offers": false,
-        "has_images_csv": false,
-        "has_prime_exclusive_offer": false,
-        "raw_current_indexes": {
-          "0": -1,
-          "1": 4200,
-          "10": -1,
-          "18": -1
-        },
-        "raw_avg_indexes": {
-          "0": -1,
-          "1": 4200,
-          "10": -1,
-          "18": -1
-        },
-        "raw_avg30_indexes": {
-          "0": -1,
-          "1": 3977,
-          "10": -1,
-          "18": -1
-        },
-        "csv_track_lengths": [
-          2,
-          2756,
-          74,
-          16624,
-          432,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          686,
           60,
+          2,
+          2,
           0,
           0,
-          2790,
-          120,
-          804,
+          0,
+          0,
+          0,
+          0,
+          0,
+          12,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
           0,
           0
         ],
         "offer_count": 0
       },
       {
-        "asin": "B0DB24DNX8",
+        "asin": "B0CYKVJHFN",
         "has_stats": true,
         "has_csv": true,
         "has_offers": false,
@@ -822,188 +969,41 @@
         "has_prime_exclusive_offer": false,
         "raw_current_indexes": {
           "0": -1,
-          "1": 2399,
+          "1": 4899,
           "10": -1,
           "18": -1
         },
         "raw_avg_indexes": {
           "0": -1,
-          "1": 2399,
+          "1": 4884,
           "10": -1,
           "18": -1
         },
         "raw_avg30_indexes": {
           "0": -1,
-          "1": 2479,
+          "1": 4667,
           "10": -1,
           "18": -1
         },
         "csv_track_lengths": [
           2,
-          436,
-          52,
-          5542,
-          58,
-          0,
-          0,
-          0,
-          4,
-          0,
-          0,
-          10,
-          8,
-          2,
-          0,
-          4574,
-          76,
-          338,
-          0,
-          0
-        ],
-        "offer_count": 0
-      },
-      {
-        "asin": "B0DS4K9HVJ",
-        "has_stats": true,
-        "has_csv": true,
-        "has_offers": false,
-        "has_images_csv": false,
-        "has_prime_exclusive_offer": false,
-        "raw_current_indexes": {
-          "0": -1,
-          "1": -1,
-          "10": -1,
-          "18": -1
-        },
-        "raw_avg_indexes": {
-          "0": -1,
-          "1": -1,
-          "10": -1,
-          "18": -1
-        },
-        "raw_avg30_indexes": {
-          "0": -1,
-          "1": 3998,
-          "10": -1,
-          "18": -1
-        },
-        "csv_track_lengths": [
           36,
-          202,
-          736,
-          6090,
-          42,
+          24,
+          3624,
+          126,
           0,
           0,
           0,
           0,
           0,
           0,
-          112,
-          892,
+          26,
+          12,
           0,
           0,
-          3830,
-          130,
-          1286,
-          0,
-          0
-        ],
-        "offer_count": 0
-      },
-      {
-        "asin": "B01E0HYAHC",
-        "has_stats": true,
-        "has_csv": true,
-        "has_offers": false,
-        "has_images_csv": false,
-        "has_prime_exclusive_offer": false,
-        "raw_current_indexes": {
-          "0": -1,
-          "1": 3597,
-          "10": -1,
-          "18": -1
-        },
-        "raw_avg_indexes": {
-          "0": -1,
-          "1": 3597,
-          "10": -1,
-          "18": -1
-        },
-        "raw_avg30_indexes": {
-          "0": -1,
-          "1": 3596,
-          "10": -1,
-          "18": -1
-        },
-        "csv_track_lengths": [
-          2,
-          2334,
-          2,
-          6504,
-          344,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          526,
-          0,
-          0,
-          0,
-          446,
-          0,
-          0,
-          0,
-          0
-        ],
-        "offer_count": 0
-      },
-      {
-        "asin": "B07WCPSQTL",
-        "has_stats": true,
-        "has_csv": true,
-        "has_offers": false,
-        "has_images_csv": false,
-        "has_prime_exclusive_offer": false,
-        "raw_current_indexes": {
-          "0": -1,
-          "1": -1,
-          "10": -1,
-          "18": -1
-        },
-        "raw_avg_indexes": {
-          "0": -1,
-          "1": -1,
-          "10": -1,
-          "18": -1
-        },
-        "raw_avg30_indexes": {
-          "0": -1,
-          "1": -1,
-          "10": -1,
-          "18": -1
-        },
-        "csv_track_lengths": [
-          2,
-          384,
-          186,
-          20362,
-          300,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1080,
-          172,
-          0,
-          0,
-          2806,
-          66,
-          1836,
+          264,
+          16,
+          194,
           0,
           0
         ],
@@ -1012,6 +1012,158 @@
     ]
   },
   "deals": [
+    {
+      "asin": "B0CDW5MNK1",
+      "title": "AIMLENTOOL 5PCS  M2 Countersink Drill Bit Set",
+      "rating": 4.2,
+      "review_count": 239,
+      "current_price": 12.98,
+      "avg_7_price": 12.98,
+      "min_7_price": 12.98,
+      "avg_30_price": 12.98,
+      "min_30_price": null,
+      "drop_percent": 5.0,
+      "drop_30_percent": 5.0,
+      "price_stats_source": "keepa_stats_30_day_threshold_buy_box",
+      "image": "https://m.media-amazon.com/images/I/31-Qda+1tJL._SL500_.jpg",
+      "image_candidates": [
+        "https://m.media-amazon.com/images/I/31-Qda+1tJL._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CDW5MNK1.01._SL500_.jpg"
+      ],
+      "amazon_url": "https://www.amazon.com/dp/B0CDW5MNK1?tag=simplewoodsho-20",
+      "checked_at": "2026-12-28T07:43:04.598542+00:00",
+      "last_checked_at": "2026-12-28T07:43:04.629712+00:00",
+      "price_type": "buy_box",
+      "price_type_label": "Buy Box price",
+      "keepa_price_index": 18,
+      "amazon_current_price": null,
+      "best_price_days": 182,
+      "best_price_message": "best price in 182 days",
+      "best_price_previous_price": 12.98,
+      "best_price_previous_date": "2026-06-28",
+      "qualification_reasons": [
+        "5%+ below 30-day average",
+        "5%+ below both 7-day and 30-day averages",
+        "best price in 90+ days"
+      ],
+      "avg_90_price": 12.98,
+      "avg_180_price": 12.98,
+      "avg_365_price": 13.57,
+      "coupon": {
+        "type": "percent",
+        "value": -5,
+        "percent": 5,
+        "amount": 0.65,
+        "label": "5% coupon",
+        "kind": "one-time",
+        "effective_price": 12.33
+      },
+      "coupon_label": "5% coupon",
+      "after_coupon_price": 12.33,
+      "coupon_verified": false,
+      "coupon_source": "keepa",
+      "coupon_qualified": true,
+      "qualification_price": 12.33,
+      "posted_at": "2026-12-28T07:43:04.629712+00:00",
+      "first_seen_at": "2026-12-28T07:43:04.629712+00:00",
+      "expires_at": "2026-12-29T07:43:04.629712+00:00"
+    },
+    {
+      "asin": "B015PVDCCG",
+      "title": "Makita BL1820B 18V Compact Lithium-Ion 2.0Ah Battery, Black",
+      "rating": 4.7,
+      "review_count": 1606,
+      "current_price": 81.25,
+      "avg_7_price": 106.88,
+      "min_7_price": 78.17,
+      "avg_30_price": 106.1,
+      "min_30_price": null,
+      "drop_percent": 24.0,
+      "drop_30_percent": 23.4,
+      "price_stats_source": "keepa_stats_30_day_threshold_amazon",
+      "image": "https://m.media-amazon.com/images/I/41Dc73Gmj5L._SL500_.jpg",
+      "image_candidates": [
+        "https://m.media-amazon.com/images/I/41Dc73Gmj5L._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B015PVDCCG.01._SL500_.jpg"
+      ],
+      "amazon_url": "https://www.amazon.com/dp/B015PVDCCG?tag=simplewoodsho-20",
+      "checked_at": "2026-12-28T07:43:04.624397+00:00",
+      "last_checked_at": "2026-12-28T07:43:04.629712+00:00",
+      "price_type": "amazon",
+      "price_type_label": "Amazon price",
+      "keepa_price_index": 0,
+      "amazon_current_price": 81.25,
+      "best_price_days": 0,
+      "best_price_message": "",
+      "best_price_previous_price": 81.25,
+      "best_price_previous_date": "2026-12-28",
+      "qualification_reasons": [
+        "5%+ below 30-day average",
+        "5%+ below both 7-day and 30-day averages"
+      ],
+      "avg_90_price": 96.13,
+      "avg_180_price": 84.58,
+      "avg_365_price": 85.82,
+      "posted_at": "2026-12-28T07:43:04.629712+00:00",
+      "first_seen_at": "2026-12-28T07:43:04.629712+00:00",
+      "expires_at": "2026-12-29T07:43:04.629712+00:00"
+    },
+    {
+      "asin": "B0CT5JRSN9",
+      "title": "Luckyway 6-1/2 Inch Circular Saw Blade 24T Framing, 5/8\" Arbor, 3-Pack",
+      "rating": 4.6,
+      "review_count": 358,
+      "current_price": 19.99,
+      "avg_7_price": 19.99,
+      "min_7_price": 19.99,
+      "avg_30_price": 19.99,
+      "min_30_price": null,
+      "drop_percent": 10.0,
+      "drop_30_percent": 10.0,
+      "price_stats_source": "keepa_stats_30_day_threshold_buy_box",
+      "image": "https://m.media-amazon.com/images/I/41gVHqXNGNL._SL500_.jpg",
+      "image_candidates": [
+        "https://m.media-amazon.com/images/I/41gVHqXNGNL._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CT5JRSN9.01._SL500_.jpg"
+      ],
+      "amazon_url": "https://www.amazon.com/dp/B0CT5JRSN9?tag=simplewoodsho-20",
+      "checked_at": "2026-12-28T07:43:04.629188+00:00",
+      "last_checked_at": "2026-12-28T07:43:04.629712+00:00",
+      "price_type": "buy_box",
+      "price_type_label": "Buy Box price",
+      "keepa_price_index": 18,
+      "amazon_current_price": null,
+      "best_price_days": 118,
+      "best_price_message": "best price in 118 days",
+      "best_price_previous_price": 19.99,
+      "best_price_previous_date": "2026-08-31",
+      "qualification_reasons": [
+        "5%+ below 30-day average",
+        "5%+ below both 7-day and 30-day averages",
+        "best price in 90+ days"
+      ],
+      "avg_90_price": 19.99,
+      "avg_180_price": 19.83,
+      "avg_365_price": 19.85,
+      "coupon": {
+        "type": "percent",
+        "value": -10,
+        "percent": 10,
+        "amount": 2.0,
+        "label": "10% coupon",
+        "kind": "one-time",
+        "effective_price": 17.99
+      },
+      "coupon_label": "10% coupon",
+      "after_coupon_price": 17.99,
+      "coupon_verified": false,
+      "coupon_source": "keepa",
+      "coupon_qualified": true,
+      "qualification_price": 17.99,
+      "posted_at": "2026-12-28T07:43:04.629712+00:00",
+      "first_seen_at": "2026-12-28T07:43:04.629712+00:00",
+      "expires_at": "2026-12-29T07:43:04.629712+00:00"
+    },
     {
       "asin": "B0FGJD48SZ",
       "title": "Dasqua 0-12\"Dial Caliper Measuring Tool, Double Shock-Proof,Stainless Steel",
@@ -4416,264 +4568,6 @@
       "posted_at": "2026-12-27T08:05:07.664114+00:00",
       "first_seen_at": "2026-12-27T08:05:07.664114+00:00",
       "expires_at": "2026-12-28T08:05:07.664114+00:00"
-    },
-    {
-      "asin": "B0DPM1BGTW",
-      "title": "POWERTEC 24 Inch x2 Universal T Track with Intersection Kit, Double-Cut Profile T Track with Predrilled Mounting Holes for Woodworking Jigs and Fixtures, Router Table, Workbench, 71711V",
-      "rating": 5.0,
-      "review_count": 3,
-      "current_price": 27.99,
-      "avg_7_price": 27.99,
-      "min_7_price": 27.99,
-      "avg_30_price": 28.23,
-      "min_30_price": null,
-      "drop_percent": 14.1,
-      "drop_30_percent": 14.9,
-      "price_stats_source": "keepa_stats_30_day_threshold_amazon",
-      "image": "https://m.media-amazon.com/images/I/41tfqHOooCL._SL500_.jpg",
-      "image_candidates": [
-        "https://m.media-amazon.com/images/I/41tfqHOooCL._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DPM1BGTW.01._SL500_.jpg"
-      ],
-      "amazon_url": "https://www.amazon.com/dp/B0DPM1BGTW?tag=simplewoodsho-20",
-      "checked_at": "2026-12-27T07:04:26.535170+00:00",
-      "last_checked_at": "2026-12-27T07:04:26.542344+00:00",
-      "price_type": "amazon",
-      "price_type_label": "Amazon price",
-      "keepa_price_index": 0,
-      "amazon_current_price": 27.99,
-      "best_price_days": 8,
-      "best_price_message": "best price in 8 days",
-      "best_price_previous_price": 27.99,
-      "best_price_previous_date": "2026-12-18",
-      "qualification_reasons": [
-        "5%+ below 30-day average",
-        "5%+ below both 7-day and 30-day averages"
-      ],
-      "avg_90_price": 27.46,
-      "avg_180_price": 26.15,
-      "avg_365_price": 26.05,
-      "coupon": {
-        "type": "amount",
-        "value": 396,
-        "amount": 3.96,
-        "label": "$3.96 coupon",
-        "kind": "one-time",
-        "effective_price": 24.03
-      },
-      "coupon_label": "$3.96 coupon",
-      "after_coupon_price": 24.03,
-      "coupon_verified": false,
-      "coupon_source": "keepa",
-      "coupon_qualified": true,
-      "qualification_price": 24.03,
-      "posted_at": "2026-12-27T07:04:26.542344+00:00",
-      "first_seen_at": "2026-12-27T07:04:26.542344+00:00",
-      "expires_at": "2026-12-28T07:04:26.542344+00:00"
-    },
-    {
-      "asin": "B0BN5R46G6",
-      "title": "SpeTool Down Cut Spiral Router Bits 1/4 Shank with Coating, 1-1/4 Inch Cutting Length 3 Inch OVL, CNC Bits for Wood Inlay Slot Mortise Cutting Carving Engraving",
-      "rating": 4.6,
-      "review_count": 426,
-      "current_price": 27.49,
-      "avg_7_price": 27.49,
-      "min_7_price": 27.49,
-      "avg_30_price": 27.49,
-      "min_30_price": null,
-      "drop_percent": 10.0,
-      "drop_30_percent": 10.0,
-      "price_stats_source": "keepa_stats_30_day_threshold_buy_box",
-      "image": "https://m.media-amazon.com/images/I/21lIJdYTzlL._SL500_.jpg",
-      "image_candidates": [
-        "https://m.media-amazon.com/images/I/21lIJdYTzlL._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BN5R46G6.01._SL500_.jpg"
-      ],
-      "amazon_url": "https://www.amazon.com/dp/B0BN5R46G6?tag=simplewoodsho-20",
-      "checked_at": "2026-12-27T07:04:26.535874+00:00",
-      "last_checked_at": "2026-12-27T07:04:26.542344+00:00",
-      "price_type": "buy_box",
-      "price_type_label": "Buy Box price",
-      "keepa_price_index": 18,
-      "amazon_current_price": null,
-      "best_price_days": 30,
-      "best_price_message": "best price in 30 days",
-      "best_price_previous_price": 27.49,
-      "best_price_previous_date": "2026-11-26",
-      "qualification_reasons": [
-        "5%+ below 30-day average",
-        "5%+ below both 7-day and 30-day averages"
-      ],
-      "avg_90_price": 26.98,
-      "avg_180_price": 26.94,
-      "avg_365_price": 26.01,
-      "coupon": {
-        "type": "percent",
-        "value": -10,
-        "percent": 10,
-        "amount": 2.75,
-        "label": "10% coupon",
-        "kind": "one-time",
-        "effective_price": 24.74
-      },
-      "coupon_label": "10% coupon",
-      "after_coupon_price": 24.74,
-      "coupon_verified": false,
-      "coupon_source": "keepa",
-      "coupon_qualified": true,
-      "qualification_price": 24.74,
-      "posted_at": "2026-12-27T07:04:26.542344+00:00",
-      "first_seen_at": "2026-12-27T07:04:26.542344+00:00",
-      "expires_at": "2026-12-28T07:04:26.542344+00:00"
-    },
-    {
-      "asin": "B0F26FQY93",
-      "title": "M-T Concealed Hinge Jig with Quick Clamp and Dust Vacuum Adapter 35mm Cabinet Door Hinges Jig Hole Drilling Hardware Jigs for Woodworking Door Cabinet Mounting Tool",
-      "rating": 4.2,
-      "review_count": 66,
-      "current_price": 40.99,
-      "avg_7_price": 40.99,
-      "min_7_price": 40.99,
-      "avg_30_price": 40.99,
-      "min_30_price": null,
-      "drop_percent": 12.2,
-      "drop_30_percent": 12.2,
-      "price_stats_source": "keepa_stats_30_day_threshold_buy_box",
-      "image": "https://m.media-amazon.com/images/I/414Y55HD6-L._SL500_.jpg",
-      "image_candidates": [
-        "https://m.media-amazon.com/images/I/414Y55HD6-L._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0F26FQY93.01._SL500_.jpg"
-      ],
-      "amazon_url": "https://www.amazon.com/dp/B0F26FQY93?tag=simplewoodsho-20",
-      "checked_at": "2026-12-27T07:04:26.538701+00:00",
-      "last_checked_at": "2026-12-27T07:04:26.542344+00:00",
-      "price_type": "buy_box",
-      "price_type_label": "Buy Box price",
-      "keepa_price_index": 18,
-      "amazon_current_price": null,
-      "best_price_days": 193,
-      "best_price_message": "best price in 193 days",
-      "best_price_previous_price": 40.99,
-      "best_price_previous_date": "2026-06-16",
-      "qualification_reasons": [
-        "5%+ below 30-day average",
-        "5%+ below both 7-day and 30-day averages",
-        "best price in 90+ days"
-      ],
-      "avg_90_price": 40.99,
-      "avg_180_price": 40.99,
-      "avg_365_price": 40.76,
-      "coupon": {
-        "type": "amount",
-        "value": 500,
-        "amount": 5.0,
-        "label": "$5 coupon",
-        "kind": "one-time",
-        "effective_price": 35.99
-      },
-      "coupon_label": "$5 coupon",
-      "after_coupon_price": 35.99,
-      "coupon_verified": false,
-      "coupon_source": "keepa",
-      "coupon_qualified": true,
-      "qualification_price": 35.99,
-      "posted_at": "2026-12-27T07:04:26.542344+00:00",
-      "first_seen_at": "2026-12-27T07:04:26.542344+00:00",
-      "expires_at": "2026-12-28T07:04:26.542344+00:00"
-    },
-    {
-      "asin": "B0D9V8Y5G6",
-      "title": "BUCKTOOL 6-Inch Random Orbital Sander, 3A Brushless, 4000-10000 OPM",
-      "rating": 4.6,
-      "review_count": 60,
-      "current_price": 124.5,
-      "avg_7_price": 124.5,
-      "min_7_price": 124.5,
-      "avg_30_price": 124.5,
-      "min_30_price": null,
-      "drop_percent": 10.0,
-      "drop_30_percent": 10.0,
-      "price_stats_source": "keepa_stats_30_day_threshold_buy_box",
-      "image": "https://m.media-amazon.com/images/P/B0D9V8Y5G6.01._SL500_.jpg",
-      "image_candidates": [
-        "https://m.media-amazon.com/images/P/B0D9V8Y5G6.01._SL500_.jpg"
-      ],
-      "amazon_url": "https://www.amazon.com/dp/B0D9V8Y5G6?tag=simplewoodsho-20",
-      "checked_at": "2026-12-28T05:04:41.589714+00:00",
-      "last_checked_at": "2026-12-28T05:04:41.592417+00:00",
-      "price_type": "buy_box",
-      "price_type_label": "Buy Box price",
-      "keepa_price_index": 18,
-      "amazon_current_price": null,
-      "best_price_days": 5840,
-      "best_price_message": "best price in 5840 days",
-      "best_price_previous_price": null,
-      "best_price_previous_date": "2010-12-31",
-      "qualification_reasons": [
-        "5%+ below 30-day average",
-        "5%+ below both 7-day and 30-day averages",
-        "best price in 90+ days"
-      ],
-      "avg_90_price": 128.85,
-      "avg_180_price": 134.11,
-      "avg_365_price": 136.72,
-      "coupon": {
-        "type": "percent",
-        "value": -10,
-        "percent": 10,
-        "amount": 12.45,
-        "label": "10% coupon",
-        "kind": "one-time",
-        "effective_price": 112.05
-      },
-      "coupon_label": "10% coupon",
-      "after_coupon_price": 112.05,
-      "coupon_verified": false,
-      "coupon_source": "keepa",
-      "coupon_qualified": true,
-      "qualification_price": 112.05,
-      "posted_at": "2026-12-27T07:04:26.542344+00:00",
-      "first_seen_at": "2026-12-27T07:04:26.542344+00:00",
-      "expires_at": "2026-12-28T07:04:26.542344+00:00"
-    },
-    {
-      "asin": "B09BF2T2K5",
-      "title": "Gator Random Orbit Hook & Loop Sanding Discs, 5\", 320 Grit, 50-Pack",
-      "rating": 4.3,
-      "review_count": 10,
-      "current_price": 20.35,
-      "avg_7_price": 20.84,
-      "min_7_price": 20.35,
-      "avg_30_price": 22.45,
-      "min_30_price": null,
-      "drop_percent": 2.4,
-      "drop_30_percent": 9.4,
-      "price_stats_source": "keepa_stats_30_day_threshold_amazon",
-      "image": "https://m.media-amazon.com/images/I/41uG448w02L._SL500_.jpg",
-      "image_candidates": [
-        "https://m.media-amazon.com/images/I/41uG448w02L._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09BF2T2K5.01._SL500_.jpg"
-      ],
-      "amazon_url": "https://www.amazon.com/dp/B09BF2T2K5?tag=simplewoodsho-20",
-      "checked_at": "2026-12-27T19:04:22.454879+00:00",
-      "last_checked_at": "2026-12-27T19:04:22.465025+00:00",
-      "price_type": "amazon",
-      "price_type_label": "Amazon price",
-      "keepa_price_index": 0,
-      "amazon_current_price": 20.35,
-      "best_price_days": 5,
-      "best_price_message": "best price in 5 days",
-      "best_price_previous_price": 20.35,
-      "best_price_previous_date": "2026-12-22",
-      "qualification_reasons": [
-        "5%+ below 30-day average"
-      ],
-      "avg_90_price": 21.84,
-      "avg_180_price": 20.97,
-      "avg_365_price": 20.52,
-      "posted_at": "2026-12-27T07:04:26.542344+00:00",
-      "first_seen_at": "2026-12-27T07:04:26.542344+00:00",
-      "expires_at": "2026-12-28T07:04:26.542344+00:00"
     }
   ],
   "qualification_rules": {
